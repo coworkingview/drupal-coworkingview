@@ -1,0 +1,31 @@
+<?php
+
+/**
+ * @file
+ * Links city names to their coworking pages on CoworkingView.
+ */
+
+declare(strict_types=1);
+
+use Drupal\Core\Routing\RouteMatchInterface;
+use Drupal\Core\Url;
+
+/**
+ * Implements hook_help().
+ */
+function coworkingview_city_links_help(string $route_name, RouteMatchInterface $route_match): ?string {
+  if ($route_name !== 'help.page.coworkingview_city_links') {
+    return NULL;
+  }
+
+  $output = '<h2>' . t('About') . '</h2>';
+  $output .= '<p>' . t('CoworkingView City Links turns city names into links to their coworking pages on <a href=":url">CoworkingView</a>. It makes no network requests.', [':url' => 'https://coworkingview.com']) . '</p>';
+  $output .= '<h2>' . t('Uses') . '</h2>';
+  $output .= '<dl>';
+  $output .= '<dt>' . t('Text formats') . '</dt>';
+  $output .= '<dd>' . t('Enable the <em>CoworkingView city links</em> filter in a <a href=":formats">text format</a>, then write <code>[coworkingview]Málaga[/coworkingview]</code> or <code>[coworkingview lang=es]A Coruña[/coworkingview]</code>.', [':formats' => Url::fromRoute('filter.admin_overview')->toString()]) . '</dd>';
+  $output .= '<dt>' . t('Twig templates') . '</dt>';
+  $output .= '<dd>' . t("Use <code>{{ 'Málaga'|coworkingview_city('es') }}</code>.") . '</dd>';
+  $output .= '</dl>';
+  return $output;
+}

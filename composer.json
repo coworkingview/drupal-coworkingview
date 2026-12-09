@@ -1,0 +1,22 @@
+{
+    "name": "drupal/coworkingview_city_links",
+    "description": "Turns city names into links to their coworking pages on CoworkingView.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://coworkingview.com",
+    "keywords": ["Drupal", "coworking", "filter", "shortcode", "links"],
+    "authors": [
+        {
+            "name": "CoworkingView",
+            "email": "info@coworkingview.com",
+            "homepage": "https://coworkingview.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/coworkingview/drupal-coworkingview/issues",
+        "source": "https://github.com/coworkingview/drupal-coworkingview"
+    },
+    "require": {
+        "drupal/core": "^10.3 || ^11"
+    }
+}

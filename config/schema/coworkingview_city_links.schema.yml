@@ -1,0 +1,13 @@
+filter_settings.coworkingview_city_links:
+  type: mapping
+  label: 'CoworkingView city links filter settings'
+  mapping:
+    default_language:
+      type: string
+      label: 'Default language'
+      constraints:
+        Choice:
+          choices:
+            - en
+            - es
+            - de

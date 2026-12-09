@@ -1,0 +1,8 @@
+name: CoworkingView City Links
+type: module
+description: 'Turns city names into links to their coworking pages on CoworkingView, with a text format filter and a Twig filter.'
+package: Content authoring
+core_version_requirement: ^10.3 || ^11
+dependencies:
+  - drupal:filter
+configure: filter.admin_overview

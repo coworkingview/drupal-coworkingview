@@ -1,0 +1,5 @@
+services:
+  coworkingview_city_links.twig_extension:
+    class: Drupal\coworkingview_city_links\Twig\CityLinkTwigExtension
+    tags:
+      - { name: twig.extension }
